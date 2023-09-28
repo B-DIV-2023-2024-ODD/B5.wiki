@@ -14,3 +14,4 @@ a home food outlet prepare soft drinks and stores them in plastic bottles. becau
 |8|what others features are expected?| it should have indicator to signal process completion, it must be clean and hydienic,should sense thebottle|function|
 |9|how much machine can cost?| try to make it within rs 4000| constraint|
 
+
