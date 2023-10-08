@@ -1,1 +1,1 @@
-Welcome to the B5 wiki!
+Welcome to Team No. 5
