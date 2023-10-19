@@ -1,3 +1,0 @@
-
-|sn.no|name| age|
-|      |   |    |
